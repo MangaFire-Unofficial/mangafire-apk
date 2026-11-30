@@ -3,164 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="MangaFire for Android — a single-site reader. Version 1.4.">
-<title>MangaFire 1.4 — Android</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://mangafire-unofficial.github.io/">
+<link rel="canonical" href="https://mangafire-unofficial.github.io/">
+<title>MangaFire has moved</title>
 <style>
-  :root {
-    --bg: #0b0e13;
-    --surface: #12171f;
-    --line: #232b36;
-    --text: #e8eef6;
-    --muted: #8b97a8;
-    --accent: #5b9dff;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; min-height: 100%; }
+  :root { color-scheme: dark; }
   body {
-    background:
-      radial-gradient(1100px 600px at 85% -10%, #16233a 0%, transparent 60%),
-      var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    -webkit-font-smoothing: antialiased;
-    display: flex;
-    justify-content: center;
-    padding: 48px 20px 64px;
-  }
-  main { width: 100%; max-width: 720px; }
-  .kicker {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  .kicker .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
-  h1 {
-    margin: 22px 0 6px;
-    font-size: clamp(42px, 9vw, 72px);
-    line-height: .95;
-    letter-spacing: -.045em;
-    font-weight: 600;
-  }
-  h1 .version { color: var(--accent); }
-  .lede {
-    margin: 18px 0 0;
-    max-width: 54ch;
-    color: var(--muted);
-    font-size: 16px;
-    line-height: 1.6;
-  }
-  .rule { height: 1px; background: var(--line); margin: 32px 0; border: 0; }
-  .download {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 52px;
-    padding: 0 22px;
-    border-radius: 12px;
-    background: var(--accent);
-    color: #07101f;
-    font-weight: 650;
-    font-size: 15px;
-    text-decoration: none;
-    transition: transform .15s ease, filter .15s ease;
-  }
-  .download:hover { transform: translateY(-1px); filter: brightness(1.06); }
-  .download:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
-  .download svg { width: 18px; height: 18px; }
-  .meta {
-    margin: 26px 0 0;
+    margin: 0;
+    min-height: 100svh;
     display: grid;
-    grid-template-columns: 110px 1fr;
-    gap: 10px 18px;
-    font-size: 13px;
+    place-items: center;
+    background: #050607;
+    color: #b9c2cc;
+    font: 16px/1.6 ui-sans-serif, system-ui, sans-serif;
+    text-align: center;
+    padding: 24px;
   }
-  .meta dt { color: var(--muted); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding-top: 2px; }
-  .meta dd { margin: 0; color: var(--text); }
-  .hash { font-family: var(--mono); font-size: 11.5px; line-height: 1.55; color: var(--muted); word-break: break-all; }
-  h2 { margin: 0 0 12px; font-size: 12px; font-family: var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
-  ol { margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.75; font-size: 14px; }
-  ol strong { color: var(--text); font-weight: 550; }
-  .note {
-    margin-top: 30px;
-    padding: 16px 18px;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: color-mix(in srgb, var(--surface) 82%, transparent);
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.65;
-  }
-  .note b { color: var(--text); font-weight: 550; }
-  footer {
-    margin-top: 36px;
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: .06em;
-    color: #5f6b7c;
-  }
-  footer a { color: inherit; text-decoration: none; border-bottom: 1px solid #2b3543; }
-  footer a:hover { color: var(--muted); }
+  a { color: #7dd3fc; text-underline-offset: 3px; }
+  p { max-width: 40ch; }
 </style>
 </head>
 <body>
-<main>
-  <div class="kicker"><span class="dot"></span> MangaFire / Android</div>
-  <h1>MangaFire <span class="version">1.4</span></h1>
-  <p class="lede">
-    A single-site reader for MangaFire. No accounts, no analytics, no browser
-    chrome. This build adds in-app update checks and a new Updates section in
-    the About sheet.
+  <p>MangaFire now lives at
+    <a href="https://mangafire-unofficial.github.io/">mangafire-unofficial.github.io</a>.
   </p>
-
-  <hr class="rule">
-
-  <a class="download" href="mangafire-1.4.apk" download>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
-    </svg>
-    Download mangafire.apk
-  </a>
-
-  <dl class="meta">
-    <dt>Version</dt><dd>1.4 (versionCode 5)</dd>
-    <dt>Size</dt><dd>720 KiB · 736,758 bytes</dd>
-    <dt>Signing</dt><dd>CN=Harsha_Jay</dd>
-    <dt>SHA-256</dt><dd class="hash">1101b908e0e6c89ac5fb78962576773e5c3edc290e478685e8faad021a302593</dd>
-  </dl>
-
-  <hr class="rule">
-
-  <h2>First install</h2>
-  <ol>
-    <li>Download the APK on the Android device.</li>
-    <li>Open it and allow <strong>install unknown apps</strong> for your browser or file manager when Android asks.</li>
-    <li>Android will show its installer sheet. Confirm the install.</li>
-  </ol>
-
-  <p class="note">
-    <b>Updates are in-app from 1.4 onward.</b> The app checks
-    <code>latest.properties</code> on a cold start (at most once every 12 hours)
-    and shows the result in <b>About &amp; ownership</b>. The APK is checked
-    against its size, SHA-256, package name, version code, and the installed
-    app's signing certificate before Android's installer is opened.
-  </p>
-
-  <footer>
-    <span>Harsha_Jay</span>
-    <span><a href="latest.properties">latest.properties</a> · <a href="https://github.com/MangaFire-Unofficial/mangafire-apk">source</a></span>
-  </footer>
-</main>
 </body>
 </html>
